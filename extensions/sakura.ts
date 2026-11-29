@@ -1,6 +1,7 @@
-import { createProvider, openAICompletionsApi } from "@earendil-works/pi-ai/compat";
+import { createProvider } from "@earendil-works/pi-ai/compat";
 import type { Model } from "@earendil-works/pi-ai";
 import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
+import { sakuraCompletionsApi } from "./image-limit.ts";
 import { accountUsageProvider, fetchAccountUsage } from "./account-usage.ts";
 import { BASE_URL, FREE_CHAT_REQUESTS_PER_MONTH, MODEL_SPECS, classifyCatalog, summarizeSession } from "./catalog.ts";
 
@@ -59,7 +60,7 @@ export default function (pi: ExtensionAPI) {
       },
     },
     models: ALL_MODELS,
-    api: openAICompletionsApi(),
+    api: sakuraCompletionsApi(),
   });
 
   pi.registerProvider({

@@ -6,12 +6,12 @@ export const BASE_URL = "https://api.ai.sakura.ad.jp/v1";
 export const FREE_CHAT_REQUESTS_PER_MONTH = 3000;
 
 export const MODEL_SPECS = [
-  { id: "gpt-oss-120b", name: "GPT OSS 120B", contextWindow: 131072, maxTokens: 32000, input: ["text"], inputJPY: 0.15, outputJPY: 0.75 },
-  { id: "preview/gemma-4-31B-it", name: "Gemma 4 31B", contextWindow: 262144, maxTokens: 32000, input: ["text", "image"], inputJPY: 0.24, outputJPY: 0.96 },
-  { id: "preview/Qwen3.6-35B-A3B", name: "Qwen3.6 35B A3B", contextWindow: 262144, maxTokens: 32000, input: ["text", "image"], inputJPY: 0.3, outputJPY: 1.5 },
-  { id: "preview/Kimi-K2.7-Code", name: "Kimi K2.7 Code", contextWindow: 262144, maxTokens: 32000, input: ["text", "image"], inputJPY: 0.52, outputJPY: 5.04 },
-  { id: "preview/GLM-5.3-Flash", name: "GLM 5.3 Flash", contextWindow: 1048575, maxTokens: 32000, input: ["text", "image"], inputJPY: 0.4, outputJPY: 4 },
-  { id: "preview/DeepSeek-V4.1-Flash-1017", name: "DeepSeek V4.1 Flash 1017", contextWindow: 1048575, maxTokens: 32000, input: ["text", "image"], inputJPY: 0.4, outputJPY: 4 },
+  { id: "gpt-oss-120b", name: "GPT OSS 120B", contextWindow: 131072, maxTokens: 32000, input: ["text"], maxImages: 0, inputJPY: 0.15, outputJPY: 0.75 },
+  { id: "preview/gemma-4-31B-it", name: "Gemma 4 31B", contextWindow: 262144, maxTokens: 32000, input: ["text", "image"], maxImages: 3, inputJPY: 0.24, outputJPY: 0.96 },
+  { id: "preview/Qwen3.6-35B-A3B", name: "Qwen3.6 35B A3B", contextWindow: 262144, maxTokens: 32000, input: ["text", "image"], maxImages: 3, inputJPY: 0.3, outputJPY: 1.5 },
+  { id: "preview/Kimi-K2.7-Code", name: "Kimi K2.7 Code", contextWindow: 262144, maxTokens: 32000, input: ["text", "image"], maxImages: 3, inputJPY: 0.52, outputJPY: 5.04 },
+  { id: "preview/GLM-5.3-Flash", name: "GLM 5.3 Flash", contextWindow: 1048575, maxTokens: 32000, input: ["text", "image"], maxImages: 3, inputJPY: 0.4, outputJPY: 4 },
+  { id: "preview/DeepSeek-V4.1-Flash-1017", name: "DeepSeek V4.1 Flash 1017", contextWindow: 1048575, maxTokens: 32000, input: ["text", "image"], maxImages: 3, inputJPY: 0.4, outputJPY: 4 },
 ] as const;
 
 export function classifyCatalog(ids: readonly string[]) {
